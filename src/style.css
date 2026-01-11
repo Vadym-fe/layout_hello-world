@@ -1,8 +1,8 @@
 /* styles go here */
 
 :root {
---nav-height: 60px;
---blue: #00ACDC;
+  --nav-height: 60px;
+  --blue: #00acdc;
 }
 
 body {
@@ -29,19 +29,22 @@ header {
   display: block;
 }
 
-.header-list {
+.nav__list {
   display: flex;
-  gap: 20px;
   padding: 0;
   margin: 0 50px 0 0;
   list-style: none;
 }
 
-.header-item {
+.nav__item {
   font-size: 12px;
 }
 
-.nav__link{
+.nav__item:not(:last-child) {
+  margin-right: 20px;
+}
+
+.nav__link {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -65,7 +68,7 @@ header {
 }
 
 .nav__link.is-active::after {
-  content: "";
+  content: '';
   position: absolute;
   height: 4px;
   border-radius: 8px;
